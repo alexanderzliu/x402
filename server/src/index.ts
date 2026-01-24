@@ -4,7 +4,7 @@ import { promptRouter } from './routes/prompt'; // import promptRouter which han
 
 const app = express(); // create an express application ie our server
 
-app.use(express.jsom()); // Middleware to parse JSON bodies
+app.use(express.json()); // Middleware to parse JSON bodies
 
 app.use('/api', promptRouter); // promptRouter handles routes under /api
 
